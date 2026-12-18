@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a tiny card battler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="Emberfall Duels game table">
+  <section id="table">
+    <div id="enemy-row" class="hero-row"></div>
+    <div id="enemy-hand" class="hand backs" aria-label="Opponent hand"></div>
+    <div id="enemy-board" class="board" aria-label="Opponent board"></div>
+    <div id="midline"><span id="turn-banner">Your turn</span></div>
+    <div id="player-board" class="board" aria-label="Your board"></div>
+    <div id="player-row" class="hero-row"></div>
+    <div id="player-hand" class="hand" aria-label="Your hand"></div>
+  </section>
+  <aside id="rail">
+    <h1>EMBERFALL<br><span>DUELS</span></h1>
+    <p class="tagline">Summon ember spirits, trade blows, and burn the rival keeper down to zero.</p>
+    <div id="score-box"></div>
+    <button id="end-turn" type="button">End turn <kbd>E</kbd></button>
+    <button id="new-game" type="button">New duel</button>
+    <div id="log" aria-live="polite"></div>
+    <p class="keys">Click a card to play it. Click a glowing spirit, then a target. Keys <kbd>1</kbd>–<kbd>7</kbd> pick cards, <kbd>E</kbd> ends the turn.</p>
+  </aside>
+  <div id="overlay"></div>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
